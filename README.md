@@ -9,10 +9,10 @@ Yes. Even a purely classical record with only three labels suffices. Two or thre
 A fixed public channel is coupled to its minimal Stinespring environment, and a fixed access channel exposes only a register $`Z`$. For each independent use, the helper receives that register. The helper chooses a binary acceptance effect on all exposed records together, without acting on the native public systems. On success the public subchannel must have the form
 
 ```math
-\mathcal S(X)=\operatorname{Tr}(X)\,\kappa,\qquad \kappa\succeq0.
+\mathcal S(X)=\mathrm{Tr}(X)\,\kappa,\qquad \kappa\succeq0.
 ```
 
-Thus both the acceptance probability $`p=\operatorname{Tr}\kappa`$ and the normalized public output are input-independent, including for an input entangled with an untouched reference. Rejected blocks also consume all their channel uses.
+Thus both the acceptance probability $`p=\mathrm{Tr}\kappa`$ and the normalized public output are input-independent, including for an input entangled with an untouched reference. Rejected blocks also consume all their channel uses.
 
 ## Results
 
@@ -34,6 +34,16 @@ p_1p_2\le p_{12}\le\min(p_1,p_2).
 
 The lower bound is attained whenever either factor has an injective accessible-effect-to-public-Choi map, including an injective reduced range after a completely positive unital projection. In particular, at most two classical labels in either factor cannot generate strict collective advantage, even alongside a quantum factor. Full access to a minimal Stinespring environment also satisfies injectivity. The three-label example therefore attains the smallest possible classical accessible alphabet for failure of tensorization.
 
+### Many-copy rate
+
+The family of ternary devices has an exact threshold: all block lengths tensorize at ratios up to 2, while every ratio above 2 exhibits strict two-copy gain. A polynomial-size symmetric linear program, an analytic upper bound and exact rational finite-block certificates yield the following interval at ratio 4:
+
+```math
+0.3498054\lt\rho(4)\lt0.3509531 .
+```
+
+Here the rate is the limiting per-use success base; it is not the success probability of a single operation. Its exact value is open. See [regularization](science/regularization.md) for the precise definition and certificates.
+
 ## Reading routes
 
 - [Scientific account](science/README.md): exact model, product theorem, counterexample, many-copy regularization and boundaries.
@@ -45,6 +55,7 @@ Run the small-block checks from the repository root:
 
 ```bash
 python verification/verify.py
+python verification/verify_regularization.py --large
 ```
 
 ## Open question
