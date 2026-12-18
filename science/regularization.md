@@ -194,7 +194,7 @@ Product acceptance on two independent blocks proves $`p_{n+m}\geq p_np_m`$. Each
        =\sup_{n\geq1}p_n(R)^{1/n}.
 ```
 
-The success probability decays exponentially under this repeated-device model. For $`R\leq2`$ the exact rate is already known, namely $`\rho(R)=2/(R+1)`$.
+For ratios greater than 1 the success probability decays exponentially under this repeated-device model; at ratio 1 it is identically one. For $`R\leq2`$ the exact rate is already known, namely $`\rho(R)=2/(R+1)`$.
 
 For $`R\gt 2`$, normalize the all-$`r`$ weights of any positive-success block to a probability law $`Q(B)=u_B/A`$. Each membership indicator has mean at most $`1/R\lt 1/2`$, and every atom has probability at most $`1/A`$. With base-two entropy and binary entropy function $`h_2`$, subadditivity and monotonicity on $`[0,1/2]`$ imply
 

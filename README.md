@@ -51,7 +51,7 @@ Here the rate is the limiting per-use success base; it is not the success probab
 - [Reproducible checks](verification/README.md): exact rational feasibility and matching finite-block bounds.
 - [Related work and bibliography](references/RELATED_WORK.md): relationship to input-blind extraction, positive Doeblin coefficients and SDP product rules.
 
-Run the small-block checks from the repository root:
+Run the exact finite-block checks, including the 800-copy certificate, from the repository root:
 
 ```bash
 python verification/verify.py
