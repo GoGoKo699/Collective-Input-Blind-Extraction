@@ -1,0 +1,19 @@
+# Collective Input-Blind Extraction
+
+> Fixed restricted environment access can fail tensorization for exact input-blind extraction, even with three classical labels, the smallest possible classical alphabet. The exact one-, two-, three-copy success probabilities are 4/15, 2/25, and 4/125.
+
+The public native output cannot be processed. The sole decision is a joint binary effect on independent accessible registers. The accepted map must equal a subnormalized replacement map on all input operators, including arbitrary references. Failed trials count. Product and marginal bounds hold generally; either factor's injective effect-to-public-Choi map suffices for tensorization, including appropriate completely positive unital projection reductions. Classical records of at most two labels cannot give strict collective advantage against any partner.
+
+A one-parameter family tensorizes at every block length for ratio 1 through 2 and strictly improves with two copies above 2. A symmetric LP and exact finite certificates bound the regularized rate; its exact value above the threshold remains open. The example is classical and does not contradict unrestricted environment extraction or positive intrinsic Doeblin multiplicativity.
+
+## Main sources
+
+- [README](README.md): overview, scope and main results
+- [Scientific account](science/README.md): proof progression
+- [Model and tensorization](science/model-and-tensorization.md): definitions and structural theorems
+- [Classical counterexample](science/classical-counterexample.md): physical witness and finite exact proofs
+- [Regularization](science/regularization.md): one-parameter family, LP, rate bounds
+- [Limitations](science/limitations.md): exact assumptions and open questions
+- [Learning route](learning/README.md): textbook anchor, bridge, milestones
+- [Verification](verification/README.md): exact finite computations
+- [Related work](references/RELATED_WORK.md): comparison and bibliography
