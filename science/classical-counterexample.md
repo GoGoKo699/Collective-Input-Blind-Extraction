@@ -120,11 +120,18 @@ Choose symmetric certificates indexed by the number $`h`$ of row-1 factors. Each
 
 The normalization is immediate from the binomial multiplicities: $`4/3-1/3=1`$, $`2-2/2=1`$, and $`8/5-3/5=1`$. For completeness, the full row-space coefficients by sorted label type are
 
-| $`k`$ | Coefficients $`d`$ |
-|---|---|
-| 1 | $`1:4/3,\ 2:0,\ 3:-4/3`$ |
-| 2 | $`11:2,\ 12:0,\ 13:-2,\ 22:-2,\ 23:-2,\ 33:0`$ |
-| 3 | $`111:8/5,\ 112:4/5,\ 113:-4/5,\ 122:0,\ 123:-4/5,\ 133:0,\ 222:-4/5,\ 223:-4/5,\ 233:0,\ 333:0`$ |
+| Copies | Sorted label types | Coefficient |
+|---:|---|---:|
+| 1 | 1 | 4/3 |
+| 1 | 2 | 0 |
+| 1 | 3 | −4/3 |
+| 2 | 11 | 2 |
+| 2 | 12, 33 | 0 |
+| 2 | 13, 22, 23 | −2 |
+| 3 | 111 | 8/5 |
+| 3 | 112 | 4/5 |
+| 3 | 113, 123, 222, 223 | −4/5 |
+| 3 | 122, 133, 233, 333 | 0 |
 
 Every nonzero positive coefficient is paired with acceptance one; every negative coefficient is paired with acceptance zero. Thus the feasible effects attain the upper bounds exactly. No LP solver, floating-point optimization, or assumption of separable measurements is needed.
 
